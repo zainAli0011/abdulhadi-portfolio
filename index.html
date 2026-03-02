@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abdul Hadi - SEO & Digital Marketing Expert helping businesses grow through organic search and data-driven strategies.">
+    <title>Abdul Hadi | SEO & Digital Marketing Expert</title>
+    <style>
+        :root {
+            --primary: #2563eb; /* Royal Blue */
+            --dark: #1e293b;    /* Slate Dark */
+            --light: #f8fafc;   /* Off White */
+            --accent: #f59e0b;  /* Amber for CTAs */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 2rem;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 6rem 1rem;
+            background: linear-gradient(rgba(30, 41, 59, 0.9), rgba(30, 41, 59, 0.9)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+            color: #cbd5e1;
+        }
+
+        /* Sections General */
+        section {
+            padding: 5rem 10%;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--dark);
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Stats Section */
+        .stats {
+            background-color: var(--dark);
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .stat-item {
+            margin: 1rem;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        /* Portfolio/Case Studies */
+        .case-study {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 4rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+        }
+
+        .case-content h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .result-badge {
+            background: #dcfce7;
+            color: #166534;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        /* Contact */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--dark);
+            color: white;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .nav-links { display: none; } /* Simplified for demo */
+            .case-study { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Abdul Hadi.</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Case Studies</a>
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <h1>Rank Higher. Sell More.</h1>
+        <p>I am Abdul Hadi, an SEO & Digital Marketing Expert. I help businesses dominate search results and turn organic traffic into revenue.</p>
+        <a href="#contact" class="btn" style="background-color: var(--accent);">Get a Free Audit</a>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-item">
+            <div class="stat-number">5+</div>
+            <div>Years Experience</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">150+</div>
+            <div>Projects Completed</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">300%</div>
+            <div>Avg. Traffic Growth</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p>Hello! I'm Abdul Hadi. I don't just "do SEO"—I build comprehensive digital ecosystems. In a world of changing algorithms, I focus on the one thing that never changes: <strong>User Intent.</strong></p>
+            <br>
+            <p>With a background in technical analysis and content strategy, I bridge the gap between complex code and compelling copy. Whether you need to fix a penalized site or launch a new brand, I provide the roadmap to get you there.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>My Expertise</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🔍</div>
+                <h3>Technical SEO</h3>
+                <p>Site audits, speed optimization, schema markup, and crawlability fixes to ensure Google loves your site.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📝</div>
+                <h3>Content Strategy</h3>
+                <p>Keyword research and content planning that answers user questions and establishes topical authority.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔗</div>
+                <h3>Off-Page SEO</h3>
+                <p>Ethical link-building campaigns and digital PR to boost your domain authority and trust flow.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>PPC & Analytics</h3>
+                <p>Google Ads management and GA4 setup to track every dollar spent and maximize ROI.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Case Studies -->
+    <section id="portfolio" style="background-color: #f1f5f9;">
+        <h2>Proven Results</h2>
+        
+        <div class="case-study">
+            <div class="case-content">
+                <h3>E-Commerce Fashion Brand</h3>
+                <p><strong>Challenge:</strong> The site had high traffic but low conversion and was stuck on page 2 for main keywords.</p>
+                <p><strong>Solution:</strong> Implemented technical SEO fixes, optimized product descriptions, and built a blog strategy.</p>
+                <div class="result-badge">Result: +240% Organic Revenue in 6 Months</div>
+            </div>
+        </div>
+
+        <div class="case-study">
+            <div class="case-content">
+                <h3>SaaS B2B Platform</h3>
+                <p><strong>Challenge:</strong> New launch with zero domain authority.</p>
+                <p><strong>Solution:</strong> Focused on "Skyscraper" content technique and aggressive backlink outreach.</p>
+                <div class="result-badge">Result: #1 Ranking for "Best CRM Software" within 8 Months</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Let's Grow Your Business</h2>
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Website URL (Optional)">
+                <textarea rows="5" placeholder="Tell me about your project goals..." required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Abdul Hadi. All Rights Reserved.</p>
+        <p>SEO Expert | Digital Marketer</p>
+    </footer>
+
+</body>
+</html>
